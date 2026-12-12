@@ -2,9 +2,9 @@
 
 **Forward deployed product leader · B2B SaaS · industrial, energy and physical-world AI**
 
-I work where software meets the customer's reality. For ten years I've shipped enterprise B2B data and AI products, most recently agentic SaaS for sustainability at global scale. My best work happens on site: sitting with client teams, mapping how their operations really run, prototyping with them in the room, and turning what works into product.
+I build software with customers, not just for them. For ten years I've shipped enterprise B2B data and AI products, most recently agentic SaaS for sustainability at global scale. I'm as comfortable presenting strategy to a C-suite as I am standing on a factory floor working out why the data doesn't match what the operators see, and the best products I've built came from moving between the two.
 
-This GitHub is the same approach applied to the physical world. I take AI out of the browser and make it work on real equipment: sensors, controllers, machines with buttons and lights instead of APIs. Then I write up what happened when it met reality.
+**This GitHub is where I follow my interest in the physical world**: how software can solve real-life problems when it reaches beyond the screen. I take AI out of the browser and put it to work on real equipment (sensors, controllers, machines with buttons and lights instead of APIs), then write up what happened when it met reality.
 
 📍 London · [LinkedIn](https://www.linkedin.com/in/harris-karim/)
 
@@ -12,11 +12,11 @@ This GitHub is the same approach applied to the physical world. I take AI out of
 
 ## What I do
 
-- **Embed with clients.** On-site discovery with operations, IT and leadership teams to find where the real problem is, not the one in the RFP.
-- **Prototype in the room.** Working demos built alongside the customer, on their data, in days rather than quarters.
+- **Boardroom to factory floor.** Aligning C-suite on strategy and investment, then working on site with operators, engineers and IT to make it real.
+- **Build with customers.** On-site discovery to find where the real problem is, not the one in the RFP, then working prototypes built alongside the customer, on their data, in days rather than quarters.
 - **Deploy and harden.** Integrating with legacy systems and messy data, navigating security and stakeholder sign-off, and getting to production.
 - **Feed it back into product.** Turning field patterns into roadmap, reusable components and go-to-market that scales beyond one customer.
-- **Lead across the table.** Executive workshops, enterprise sales support and cross-functional teams across engineering, data and commercial.
+- **Lead across the table.** Executive workshops, enterprise sales and cross-functional teams across engineering, data and commercial.
 
 ## Building
 
