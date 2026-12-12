@@ -23,10 +23,10 @@ I build software with customers, not just for them. For ten years I've shipped e
 | Project | What it is | Status |
 |---|---|---|
 | [**air-purifier-mcp**](https://github.com/harris-product/air-purifier-mcp) | An ESP32 inside a Muji air purifier lets Claude press its buttons and read its LEDs, with closed-loop control, quiet-hours guardrails and an audit log | Software shipped · hardware in progress |
-| **industrial-mcp-bridge** | Safe agent access to Modbus / OPC UA equipment: read-only by default, writes gated and logged | Next |
-| **home-energy-agent** | Shifts real household loads to the cheapest half-hours on a UK dynamic tariff, and explains why | Planned |
-| **edge-predictive-maintenance** | Vibration sensing and on-device anomaly detection on an ESP32 | Planned |
-| **forward-deployed-playbook** | Site survey, IT/OT integration checklist, first-30-days plan, postmortem templates | Planned |
+| [**industrial-mcp-bridge**](https://github.com/harris-product/industrial-mcp-bridge) | Agents read Modbus equipment freely and change it only with a named human's approval: limits, step limits, interlocks, re-check at approval, audit trail. Includes a pump skid simulator | MVP on simulator |
+| [**home-energy-agent**](https://github.com/harris-product/home-energy-agent) | "Run the dishwasher whenever's cheapest before 7am": plans loads against Octopus Agile half-hourly prices and explains the saving | MVP · dry-run scheduling |
+| [**edge-predictive-maintenance**](https://github.com/harris-product/edge-predictive-maintenance) | A £10 ESP32 + accelerometer learns a motor's healthy vibration and flags sustained change, with a hint at the cause | MVP on simulated faults |
+| [**forward-deployed-playbook**](https://github.com/harris-product/forward-deployed-playbook) | My templates for customer deployments: discovery, site survey, IT/OT checklist, first 30 days, prototype brief, go-live, postmortem | v0.1 |
 
 ## How I build
 
@@ -50,5 +50,5 @@ On Deck Climate Tech Fellow (2021) · University of Cambridge Institute for Sust
 
 ## Toolbox
 
-Python · Model Context Protocol (MCP) · ESP32 / ESPHome · GitHub Actions
+Python · C++ · Model Context Protocol (MCP) · ESP32 / ESPHome · Modbus TCP · MQTT · GitHub Actions
 Product: on-site discovery, rapid prototyping, PRDs, roadmaps, enterprise go-to-market, data platforms, customer deployment
