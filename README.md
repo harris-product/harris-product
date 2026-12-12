@@ -1,12 +1,22 @@
 # Harris Karim
 
-**Forward deployed product leader · industrial, energy and physical-world AI**
+**Forward deployed product leader · B2B SaaS · industrial, energy and physical-world AI**
 
-I take AI out of the browser and make it work on real equipment: sensors, controllers, machines with buttons and lights instead of APIs. I've spent ten years shipping enterprise data and AI products, most recently agentic SaaS for sustainability. Here I build the things I want agents to be able to do, then write up what happened when they met the real world.
+I work where software meets the customer's reality. For ten years I've shipped enterprise B2B data and AI products, most recently agentic SaaS for sustainability at global scale. My best work happens on site: sitting with client teams, mapping how their operations really run, prototyping with them in the room, and turning what works into product.
+
+This GitHub is the same approach applied to the physical world. I take AI out of the browser and make it work on real equipment: sensors, controllers, machines with buttons and lights instead of APIs. Then I write up what happened when it met reality.
 
 📍 London · [LinkedIn](https://www.linkedin.com/in/harris-karim/)
 
 ---
+
+## What I do
+
+- **Embed with clients.** On-site discovery with operations, IT and leadership teams to find where the real problem is, not the one in the RFP.
+- **Prototype in the room.** Working demos built alongside the customer, on their data, in days rather than quarters.
+- **Deploy and harden.** Integrating with legacy systems and messy data, navigating security and stakeholder sign-off, and getting to production.
+- **Feed it back into product.** Turning field patterns into roadmap, reusable components and go-to-market that scales beyond one customer.
+- **Lead across the table.** Executive workshops, enterprise sales support and cross-functional teams across engineering, data and commercial.
 
 ## Building
 
@@ -31,8 +41,8 @@ I take AI out of the browser and make it work on real equipment: sensors, contro
 | | |
 |---|---|
 | **IFS** | Senior Product Manager, Sustainability Applications · 2025– |
-| **JLL** | Senior Director, Global Sustainability AI SaaS Products · Global Product Lead · Product Manager · 2020–2025 |
-| **CBRE** | EMEA Product Manager, enterprise property data · 2020 |
+| **JLL** | Senior Director, Global Sustainability AI SaaS Products · Global Product Lead · Product Manager · 2020–2025 · global B2B SaaS deployed with enterprise clients |
+| **CBRE** | EMEA Product Manager, enterprise data across property, sales, tenancy and leases · 2020 |
 | **Lloyds Banking Group** | Product Owner and Product Manager, commercial lending transformation · 2014–2020 |
 | **Fitch Ratings** | Business Analyst, financial data transformation · 2011–2014 |
 
@@ -41,4 +51,4 @@ On Deck Climate Tech Fellow (2021) · University of Cambridge Institute for Sust
 ## Toolbox
 
 Python · Model Context Protocol (MCP) · ESP32 / ESPHome · GitHub Actions
-Product: discovery, PRDs, roadmaps, enterprise go-to-market, data platforms, customer deployment
+Product: on-site discovery, rapid prototyping, PRDs, roadmaps, enterprise go-to-market, data platforms, customer deployment
