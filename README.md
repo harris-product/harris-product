@@ -2,7 +2,7 @@
 
 **Forward deployed product leader · industrial, energy and physical-world AI**
 
-I take AI out of the browser and make it work on real equipment: sensors, controllers, machines with buttons and lights instead of APIs. By day I lead product strategy and go-to-market for enterprise sustainability software. Here I build the things I want agents to be able to do, then write up what happened when they met the real world.
+I take AI out of the browser and make it work on real equipment: sensors, controllers, machines with buttons and lights instead of APIs. I've spent ten years shipping enterprise data and AI products, most recently agentic SaaS for sustainability. Here I build the things I want agents to be able to do, then write up what happened when they met the real world.
 
 📍 London · [LinkedIn](https://www.linkedin.com/in/harris-karim/)
 
@@ -26,7 +26,19 @@ I take AI out of the browser and make it work on real equipment: sensors, contro
 - **Product docs ship with the code.** Each repo has a PRD, a decision log and a deployment log of what broke and what changed.
 - **Runnable without my hardware.** Simulators come with the code, so anyone can try it.
 
+## Background
+
+| | |
+|---|---|
+| **IFS** | Senior Product Manager, Sustainability Applications · 2025– |
+| **JLL** | Senior Director, Global Sustainability AI SaaS Products · Global Product Lead · Product Manager · 2020–2025 |
+| **CBRE** | EMEA Product Manager, enterprise property data · 2020 |
+| **Lloyds Banking Group** | Product Owner and Product Manager, commercial lending transformation · 2014–2020 |
+| **Fitch Ratings** | Business Analyst, financial data transformation · 2011–2014 |
+
+On Deck Climate Tech Fellow (2021) · University of Cambridge Institute for Sustainability Leadership, Sustainable Real Estate · BA (Hons) Economics & Investment, London Metropolitan University
+
 ## Toolbox
 
 Python · Model Context Protocol (MCP) · ESP32 / ESPHome · GitHub Actions
-Product: discovery, PRDs, roadmaps, enterprise go-to-market, customer deployment
+Product: discovery, PRDs, roadmaps, enterprise go-to-market, data platforms, customer deployment
