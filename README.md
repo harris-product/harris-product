@@ -26,6 +26,7 @@ I build software with customers, not just for them. For ten years I've shipped e
 | [**industrial-mcp-bridge**](https://github.com/harris-product/industrial-mcp-bridge) | Agents read Modbus equipment freely and change it only with a named human's approval: limits, step limits, interlocks, re-check at approval, audit trail. Includes a pump skid simulator | MVP on simulator |
 | [**home-energy-agent**](https://github.com/harris-product/home-energy-agent) | "Run the dishwasher whenever's cheapest before 7am": plans loads against Octopus Agile half-hourly prices and explains the saving | MVP · dry-run scheduling |
 | [**edge-predictive-maintenance**](https://github.com/harris-product/edge-predictive-maintenance) | A £10 ESP32 + accelerometer learns a motor's healthy vibration and flags sustained change, with a hint at the cause | MVP on simulated faults |
+| [**emissions-ai-evals**](https://github.com/harris-product/emissions-ai-evals) | How good is an AI model at carbon accounting? 84 cases across scope classification, emissions calculation with unit conversion, invoice extraction and meter anomalies, with a baseline scorecard | v0.1 · baseline scored |
 | [**forward-deployed-playbook**](https://github.com/harris-product/forward-deployed-playbook) | My templates for customer deployments: discovery, site survey, IT/OT checklist, first 30 days, prototype brief, go-live, postmortem | v0.1 |
 
 ## How I build
